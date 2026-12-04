@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/main_style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <link rel="stylesheet" href="css/homepage-v2.css">
+  <link rel="stylesheet" href="css/research-videos.css"> <!-- ADDED: Research Videos -->
   <style>
     .hx-bio strong,
     .hx-bio a,
@@ -155,7 +156,94 @@
           </li>
         </ul>
       </div>
+      
+      <!-- ============ 3. Research Video ============ -->
+      
+      <section class="research-videos">
 
+          <div class="video-header">
+              <h3 class="hx-h2">Research Videos</h3>
+              <span class="video-count">Explore all videos</span>
+          </div>
+
+          <div class="video-wrapper">
+
+              <button class="scroll-btn scroll-left"
+                      onclick="scrollVideos(-1)">&#8592;</button>
+
+              <div class="video-track" id="videoTrack">
+
+                  <div class="video-card"
+                       onclick="openVideo('xMfjx20aTPg')">
+                      <div class="thumbnail">
+                          <img src="https://img.youtube.com/vi/xMfjx20aTPg/hqdefault.jpg">
+                          <div class="play-button">&#9654;</div>
+                      </div>
+                      <div class="video-info">
+                          <h3>IMPPAT</h3>
+<!--                          <p>Natural Product Spaces</p>-->
+                      </div>
+                  </div>
+
+                  <div class="video-card"
+                       onclick="openVideo('tYUO3CJG90E')">
+                      <div class="thumbnail">
+                          <img src="https://img.youtube.com/vi/tYUO3CJG90E/hqdefault.jpg">
+                          <div class="play-button">&#9654;</div>
+                      </div>
+                      <div class="video-info">
+                          <h3>Geometry and Topology</h3>
+<!--                          <p>Geometry and Topology</p>-->
+                      </div>
+                  </div>
+
+                  <div class="video-card"
+                       onclick="openVideo('T6NMPnIQxgg')">
+                      <div class="thumbnail">
+                          <img src="https://img.youtube.com/vi/T6NMPnIQxgg/hqdefault.jpg">
+                          <div class="play-button">&#9654;</div>
+                      </div>
+                      <div class="video-info">
+                          <h3>AgingHallmarksDB</h3>
+<!--                          <p>Research applications</p>-->
+                      </div>
+                  </div>
+
+                  <!-- ADDED: extra cards so the row scrolls (4 fit per page width) -->
+                  <div class="video-card"
+                       onclick="openVideo('YqYTNYGgHLU')">
+                      <div class="thumbnail">
+                          <img src="https://img.youtube.com/vi/YqYTNYGgHLU/hqdefault.jpg">
+                          <div class="play-button">&#9654;</div>
+                      </div>
+                      <div class="video-info">
+                          <h3>ReCAnt</h3>
+<!--                          <p>Short subtitle</p>-->
+                      </div>
+                  </div>
+
+              </div>
+
+              <button class="scroll-btn scroll-right"
+                      onclick="scrollVideos(1)">&#8594;</button>
+
+          </div>
+      </section>
+
+      <!-- Video popup -->
+      <div class="video-modal" id="videoModal"
+           onclick="closeVideo(event)">
+
+          <div class="modal-content">
+              <button class="close-modal"
+                      onclick="closeVideo()">&#215;</button>
+
+              <iframe id="videoFrame" src="" referrerpolicy="strict-origin-when-cross-origin"
+                      allow="autoplay; encrypted-media; picture-in-picture"
+                      allowfullscreen>
+              </iframe>
+          </div>
+      </div>
 
       <!-- ============ 3. MY TRAJECTORY (click to open) ============ -->
       <div class="hx-block" id="trajectory">
@@ -800,5 +888,6 @@
   </footer>
   <script src="js/site.js"></script>
   <script src="js/index.js"></script>
+  <script src="js/research-videos.js"></script> <!-- ADDED: Research Videos -->
 </body>
 </html>
