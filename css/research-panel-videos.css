@@ -1,0 +1,199 @@
+/* =====================================================================
+   Research page: videos inside each research panel (new file)
+   Layout "Option A": half-width cards, thumbnail on top, description
+   cut to 2 lines with a "Show more" button that expands the card.
+   Scoped to .rxv so it cannot affect existing research.css rules.
+   The popup player reuses .video-modal styles from research-videos.css.
+   ===================================================================== */
+
+.rx-panel .rxv {
+  --rxv-accent: #568471;
+  --rxv-gap: 18px;
+  --rxv-per-view: 2;              /* 2 cards fill the panel width */
+  /* container card: white, raised, green line on top */
+  margin: 18px 0 30px;            /* sits right under the panel title */
+  padding: 20px 22px 14px;
+  background: #fff;
+  border-top: 4px solid var(--rxv-accent);
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.08);
+  font-family: 'Cabin', sans-serif;
+}
+
+/* ---------- header ---------- */
+.rx-panel .rxv-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.rx-panel .rxv-title {
+  margin: 0;
+  font-family: 'Cabin', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--rxv-accent);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* arrows (the script shows them only when there are more cards than fit) */
+.rx-panel .rxv-nav { display: none; gap: 8px; }
+.rx-panel .rxv.has-overflow .rxv-nav { display: flex; }
+.rx-panel .rxv-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: var(--rxv-accent);
+  color: #fff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background .2s, opacity .2s;
+}
+.rx-panel .rxv-btn:hover { background: #3f6656; }
+.rx-panel .rxv-btn:disabled { opacity: .35; cursor: default; }
+
+/* ---------- row ---------- */
+.rx-panel .rxv-row {
+  display: flex;
+  align-items: flex-start;        /* opening one card doesn't stretch the other */
+  gap: var(--rxv-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 2px 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rxv-accent) transparent;
+}
+.rx-panel .rxv-row::-webkit-scrollbar { height: 6px; }
+.rx-panel .rxv-row::-webkit-scrollbar-thumb { background: var(--rxv-accent); border-radius: 3px; }
+
+/* ---------- card ---------- */
+.rx-panel .rxv-item {
+  flex: 0 0 calc((100% - (var(--rxv-per-view) - 1) * var(--rxv-gap)) / var(--rxv-per-view));
+  scroll-snap-align: start;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #e3ebe7;      /* thin outline inside the container */
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow .2s, border-color .2s;
+}
+.rx-panel .rxv-item:hover { border-color: #c9dad2; box-shadow: 0 6px 16px rgba(0,0,0,.08); }
+
+/* the thumbnail is the play button */
+.rx-panel .rxv-card {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.rx-panel .rxv-card:focus-visible { outline: 3px solid var(--rxv-accent); outline-offset: -3px; }
+
+.rx-panel .rxv-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #dfe8e4;
+  overflow: hidden;
+}
+.rx-panel .rxv-thumb img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s;
+}
+.rx-panel .rxv-card:hover .rxv-thumb img { transform: scale(1.03); }
+.rx-panel .rxv-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(86,132,113,.92);
+  color: #fff;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  box-sizing: border-box;
+  transition: transform .2s;
+}
+.rx-panel .rxv-card:hover .rxv-play { transform: translate(-50%, -50%) scale(1.1); }
+
+/* ---------- text under the thumbnail ---------- */
+.rx-panel .rxv-body { padding: 12px 14px 14px; }
+
+.rx-panel .rxv-tag {                /* optional: data-tag="IMPPAT" on the card */
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: #e6efeb;
+  color: var(--rxv-accent);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.rx-panel .rxv-name {
+  display: block;
+  margin: 0 0 4px;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: #222;
+  cursor: pointer;
+}
+.rx-panel .rxv-sub {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;            /* short card: 2 lines */
+  overflow: hidden;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: #4a5d55;
+}
+.rx-panel .rxv-item.is-open .rxv-sub {
+  display: block;                   /* expanded: full description */
+  -webkit-line-clamp: unset;
+}
+.rx-panel .rxv-more {
+  margin-top: 6px;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--rxv-accent);
+  cursor: pointer;
+}
+.rx-panel .rxv-more::after { content: ' \25BE'; }            /* ▾ */
+.rx-panel .rxv-item.is-open .rxv-more::after { content: ' \25B4'; } /* ▴ */
+.rx-panel .rxv-more:hover { text-decoration: underline; }
+.rx-panel .rxv-more[hidden] { display: none; }
+
+/* ---------- phones: one card with a peek of the next ---------- */
+@media (max-width: 600px) {
+  .rx-panel .rxv { --rxv-per-view: 1.1; --rxv-gap: 12px; padding: 16px 14px 10px; }
+}
