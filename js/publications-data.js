@@ -73,7 +73,7 @@ const publications = [
 {
     year: 2026,
     title:
-      "TickMapKB: A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India",
+      "A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India",
     authors:
       "S.R. Madgaonkar, S. Vashishth, E. Ayyanar, S. Srirama, A. Samal*",
     journal: "Scientific Data",
