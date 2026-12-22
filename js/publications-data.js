@@ -80,8 +80,7 @@ const publications = [
     area: "Others",
     href: "https://doi.org/10.1038/s41597-026-09128-5",
     status: "Published",
-    html: '<h4>\n' +
-      '<a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to TickMapKB</a>'
+    html: '<a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to TickMapKB</a>'
 },
 {
   year: 2026,
