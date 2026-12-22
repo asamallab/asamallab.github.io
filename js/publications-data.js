@@ -80,7 +80,14 @@ const publications = [
     area: "Others",
     href: "https://doi.org/10.1038/s41597-026-09128-5",
     status: "Published",
-    html: '<h4>\n<a href="https://doi.org/10.1038/s41597-026-09128-5" target="_blank">\n              TickMapKB: A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India\n            </a>\n</h4>\n<p><strong>Authors:</strong> S.R. Madgaonkar, S. Vashishth, E. Ayyanar, S. Srirama, <strong>A.\n              Samal*</strong></p>\n<p><strong>Year:</strong> 2026</p>\n<p><strong>Published:</strong> Scientific Data</p>\n<p>\n<a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to\n              TickMapKB</a>\n</p>\n<p><strong>Research Area:</strong> Others</p>',
+    html: '<h4>\n' +
+      '<a href="https://doi.org/10.1038/s41597-026-09128-5" target="_blank">\n' +
+      'TickMapKB: A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India\n'+
+      '</a>\n</h4>\n<p><strong>Authors:</strong> S.R. Madgaonkar, S. Vashishth, E. Ayyanar, S. Srirama, <strong>A.\n'+
+      'Samal*</strong></p>\n<p><strong>Year:</strong> 2026</p>\n'+
+      '<p><strong>Published:</strong> Scientific Data</p>\n<p>\n'+
+      '<a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to\n'+
+      'TickMapKB</a>\n</p>\n<p><strong>Research Area:</strong> Others</p>'
 },
 {
   year: 2026,
