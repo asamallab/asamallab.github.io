@@ -17,6 +17,7 @@ const publications = [
     '<p><strong>Authors:</strong> S.R. Madgaonkar#, N. Chivukula#, J. Karthikeyan+, H. Thangavel+, R.B. Kumar, S. Vashishth, M. Kosnik, <strong>A. Samal*</strong></p>\n' +
     '<p><strong>Year:</strong> 2026</p>\n' +
     '<p><strong>Preprint:</strong> bioRxiv 2026.12.16.774554</p>\n' +
+    '<p><a href="https://github.com/asamallab/ECOPaNEx" target="_blank">GitHub Repository</a></p>\n' +
     '<p><a href="https://cb.imsc.res.in/ecopanex/" target="_blank">Link to ECOPaNEx</a></p>\n' +
     '<p><strong>Research Area:</strong> Exposomics / Systems Toxicology</p>'
 },
