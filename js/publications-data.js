@@ -3,6 +3,26 @@ const publications = [
 {
   year: 2026,
   title:
+    "Human-in-the-loop AI approach for large-scale ecotoxicological expansion of adverse outcome pathways",
+  authors:
+    "S.R. Madgaonkar#, N. Chivukula#, J. Karthikeyan+, H. Thangavel+, R.B. Kumar, S. Vashishth, M. Kosnik, A. Samal*",
+  journal: "bioRxiv 2026.12.16.774554",
+  area: "Exposomics / Systems Toxicology",
+  href: "https://www.biorxiv.org/content/10.64898/2026.12.16.774554v1",
+  status: "Submitted",
+  html: '<h4>\n' +
+    '<a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774554v1" target="_blank">\n' +
+    'Human-in-the-loop AI approach for large-scale ecotoxicological expansion of adverse outcome pathways\n' +
+    '</a>\n</h4>\n' +
+    '<p><strong>Authors:</strong> S.R. Madgaonkar#, N. Chivukula#, J. Karthikeyan+, H. Thangavel+, R.B. Kumar, S. Vashishth, M. Kosnik, <strong>A. Samal*</strong></p>\n' +
+    '<p><strong>Year:</strong> 2026</p>\n' +
+    '<p><strong>Preprint:</strong> bioRxiv 2026.12.16.774554</p>\n' +
+    '<p><a href="https://cb.imsc.res.in/ecopanex/" target="_blank">Link to ECOPaNEx</a></p>\n' +
+    '<p><strong>Research Area:</strong> Exposomics / Systems Toxicology</p>'
+},
+{
+  year: 2026,
+  title:
     "A comparative exploration of Steinerberger curvature and resistance curvature in model and real-world complex networks",
   authors:
     "M. Mondal, P. Vasu, A. Samal*, J. Jost*",
