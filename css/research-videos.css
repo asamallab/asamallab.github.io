@@ -234,3 +234,10 @@ body.rv-modal-open { overflow: hidden; }
   .research-videos .video-card:hover { transform: none; box-shadow: none; }
   .research-videos .video-card:hover .play-button { transform: translate(-50%, -50%); }
 }
+
+@media (max-width: 480px) {
+  .research-videos,
+  .research-videos .video-wrapper,
+  .research-videos .video-track {box-sizing: border-box; width: 100%; min-width: 0; max-width: calc(100vw - 24px); }
+  .research-videos .video-card { flex: 0 0 85%; }
+}
