@@ -38,9 +38,10 @@
   display: inline-block;
   margin: 0 0 10px;
   padding: 4px 12px;
-  font-size: .75rem;
+  font-size: .68rem;
   font-weight: 700;
   letter-spacing: .04em;
+  text-transform: none;
   background: #e8efec;
   color: var(--rv-accent);
   border-radius: 999px;
