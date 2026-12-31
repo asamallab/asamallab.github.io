@@ -33,6 +33,24 @@
   white-space: nowrap;
 }
 
+/* title as a small label */
+.research-videos .video-info h3 {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  font-size: .85rem;
+  background: #e3ebe7;
+  color: var(--rv-accent-dark);
+  border-radius: 8px;
+}
+
+/* smaller description */
+.research-videos .video-info p {
+  font-size: .8rem;
+  line-height: 1.45;
+  color: #555;
+}
+
 /* ---------- track + arrows ---------- */
 .research-videos .video-wrapper {
   position: relative;
