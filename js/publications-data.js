@@ -92,16 +92,26 @@ const publications = [
     html: '<h4>\n  <a href="https://www.biorxiv.org/content/10.64898/2026.09.12.751126v1" target="_blank">\n    NANHA - Neurostimulation in Atypical Neurodevelopment: a Harmonized Atlas\n  </a>\n</h4>\n<p><strong>Authors:</strong> M. Mondal, C. Guha, S.A. Suresh, S. Vashishth, V. Muralidharan*, <strong>A. Samal*</strong></p>\n<p><strong>Year:</strong> 2026</p>\n<p><strong>Preprint:</strong> bioRxiv 2026.09.12.751126</p>\n<p><a href="https://cb.imsc.res.in/nanha/" target="_blank">Link to NANHA</a></p>\n<p><strong>Research Area:</strong> Others</p>',
 },
 {
-    year: 2026,
-    title:
-      "A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India",
-    authors:
-      "S.R. Madgaonkar, S. Vashishth, E. Ayyanar, S. Srirama, A. Samal*",
-    journal: "Scientific Data",
-    area: "Others",
-    href: "https://doi.org/10.1038/s41597-026-09128-5",
-    status: "Published",
-    html: '<a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to TickMapKB</a>'
+  year: 2026,
+  title:
+    "A FAIR Spatial Knowledgebase of Tick Species and Associated Pathogens in India",
+  authors:
+    "S.R. Madgaonkar, S. Vashishth, E. Ayyanar, S. Srirama, A. Samal*",
+  journal: "Scientific Data",
+  area: "Others",
+  href: "https://doi.org/10.1038/s41597-026-09128-5",
+  status: "Published",
+  html: '<p><a href="https://cb.imsc.res.in/tickmapkb/" target="_blank">Link to TickMapKB</a></p>\n' +
+    '<div class="px-5 pb-4">\n' +
+    '<div class="card">\n' +
+    '<div class="card-body">\n' +
+    '<p><strong>Media Coverage in:</strong></p>\n' +
+    '<ul>\n' +
+    '<li>The Hindu: <a href="https://www.thehindu.com/sci-tech/health/database-created-to-address-gaps-in-tick-borne-disease-surveillance-in-india/article71862927.ece" target="_blank">Database created to address gaps in tick-borne disease surveillance in India</a></li>\n' +
+    '</ul>\n' +
+    '</div>\n' +
+    '</div>\n' +
+    '</div>'
 },
 {
   year: 2026,
